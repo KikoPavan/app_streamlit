@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Ir para a raiz do repositório
+ROOT="$(git rev-parse --show-toplevel)"
+cd "$ROOT"
+
+# Coletar arquivos STAGED com extensões suportadas (NUL-separated)
+mapfile -d '' files < <(
+  git diff --cached --name-only --diff-filter=ACM -z \
+  | grep -z -E '\.(json|jsonc|ya?ml|toml|md|mdx)$' || true
+)
+
+# Nada a formatar? sair
+(( ${#files[@]} == 0 )) && exit 0
+
+# Rodar Prettier (com plugin TOML) só nos arquivos staged
+npx -y -p prettier@^3 -p prettier-plugin-toml \
+  prettier --write --ignore-unknown "${files[@]}"
+
+# Re-adicionar arquivos formatados ao commit
+git add -- "${files[@]}"
+
+exit 0
