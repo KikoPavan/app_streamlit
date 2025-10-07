@@ -6,3 +6,9 @@ dist/
 *.egg-info/
 *.so
 *.pyc
+.venv/
+entrada/
+saida_convertidos_txt/
+saida_divididos_zip/
+build/
+**/*.pdf

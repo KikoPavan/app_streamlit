@@ -13,3 +13,21 @@ wheels/
 
 
 .venv/
+
+# ===== docs do processo / dados gerados =====
+entrada/
+saida_convertidos_txt/
+saida_divididos_zip/
+build/
+*.pdf
+*.zip
+*.log
+*.tmp
+
+# Python / cache
+.venv/
+**/__pycache__/
+**/*.pyc
+
+# Streamlit
+.streamlit/
