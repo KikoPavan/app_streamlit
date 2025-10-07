@@ -1,0 +1,19 @@
+# pyproject.toml
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "app-streamlit"
+version = "0.1.0"
+description = "Ferramentas para processar PDFs em massa."
+dependencies = ["PyPDF2"]
+
+# 👇 ADICIONE ESTA SEÇÃO
+[project.scripts]
+converter-pdfs = "processador_pdf.converter_em_massa:main"
+dividir-pdfs = "processador_pdf.dividir_em_massa:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
