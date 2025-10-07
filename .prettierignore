@@ -12,3 +12,11 @@ saida_convertidos_txt/
 saida_divididos_zip/
 build/
 **/*.pdf
+.venv/
+build/
+dist/
+entrada/
+saida_convertidos_txt/
+saida_divididos_zip/
+*.pdf
+*.zip
