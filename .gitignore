@@ -23,3 +23,19 @@
 *.zip
 *.log
 *.tmp
+# --- app_streamlit (added) ---
+.venv/
+__pycache__/
+*.egg-info/
+build/
+dist/
+
+# Dados locais
+entrada/
+saida_convertidos_txt/
+saida_divididos_zip/
+
+# Binários
+*.pdf
+*.zip
+# --- end ---
