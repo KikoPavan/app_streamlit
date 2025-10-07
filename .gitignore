@@ -1,33 +1,25 @@
-# Python-generated files
-__pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
-
-# Virtual environments
- .venv
-
-*.egg-info/
-
-
+# venv e artefatos nunca versionados
 .venv/
 
-# ===== docs do processo / dados gerados =====
-entrada/
-saida_convertidos_txt/
-saida_divididos_zip/
-build/
+# Pastas de trabalho: ignore tudo, exceto o .gitkeep
+/entrada/*
+!/entrada/.gitkeep
+
+/saida_convertidos_txt/*
+!/saida_convertidos_txt/.gitkeep
+
+/saida_divididos_zip/*
+!/saida_divididos_zip/.gitkeep
+
+/build/*
+!/build/.gitkeep
+
+# Bytecode / cache
+**/__pycache__/
+**/*.pyc
+
+# Arquivos grandes e temporários
 *.pdf
 *.zip
 *.log
 *.tmp
-
-# Python / cache
-.venv/
-**/__pycache__/
-**/*.pyc
-
-# Streamlit
-.streamlit/
